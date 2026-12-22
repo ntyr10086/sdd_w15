@@ -22,7 +22,7 @@ page = f"""<!DOCTYPE html><html lang="zh-Hant"><meta charset="utf-8">
 <title>{html.escape(APP_TITLE)}</title>
 <body style="font-family:sans-serif;max-width:720px;margin:40px auto">
 <h1>{html.escape(APP_TITLE)}</h1>
-<p>示範筆記：{html.escape(NOTES)}</p>
+<p>示範課堂筆記：{html.escape(NOTES)}</p>
 <p>{html.escape(result['message'])}</p><ol>{cards}</ol>
 <p>難度選項：{html.escape('、'.join(LEVELS))}</p>
 <footer>目前版本：{sha}（此頁由 CD 用假的 AI 產生）</footer></body></html>"""
