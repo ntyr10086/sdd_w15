@@ -55,5 +55,5 @@ def make_cards(notes, level, ask):
 
 def format_cards(cards):
     """把卡片轉成 Markdown 給介面顯示。"""
-    return "\n\n".join(f"**Q{i}. {c['q']}**\n\nA：{c['a']}"
+    return "\n\n".join(f"**Q{i}. {c['q']}**\n\n答案：{c['a']}"
                        for i, c in enumerate(cards, start=1))
