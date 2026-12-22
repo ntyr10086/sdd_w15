@@ -5,3 +5,5 @@ MODEL = "openai/gpt-oss-20b"
 MAX_INPUT_CHARS = 1000
 CARD_COUNT = 3
 LEVELS = ["基礎", "進階", "困難", "挑戰", "入門"]
+
+
